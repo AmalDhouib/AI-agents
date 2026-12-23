@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Old git histories (kept locally)
+.git-backup/
+
+# Editor / tool folders
+.vscode/
+.github/
